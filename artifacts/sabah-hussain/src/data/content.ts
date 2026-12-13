@@ -14,6 +14,7 @@ export type Writing = {
 
 export const SUBSTACK_URL = "https://substack.com/@sabahalkhair/posts";
 export const GITHUB_URL = "https://github.com/sabah3051";
+export const LINKEDIN_URL = "https://www.linkedin.com/in/sabahh2/";
 
 export const CATEGORIES = ["All", "Essays", "Poetry", "Journals"];
 

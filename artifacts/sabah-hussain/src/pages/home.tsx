@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { motion } from "framer-motion";
 import { useResume } from "@/components/site/shell";
-import { PAINTINGS, PROJECTS, WRITINGS } from "@/data/content";
+import { LINKEDIN_URL, PAINTINGS, PROJECTS, WRITINGS } from "@/data/content";
 
 const ease = [0.2, 0.7, 0.2, 1] as const;
 
@@ -42,7 +42,10 @@ export default function Home() {
 
       <div className="text-[12.5px] leading-relaxed text-muted-foreground">
         <div className="tracked text-foreground mb-1.5">Contact</div>
-        <a href="mailto:sabahussain81@gmail.com" className="uline inline-block" data-testid="link-email">sabahussain81@gmail.com</a>
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
+          <a href="mailto:sabahussain81@gmail.com" className="uline inline-block" data-testid="link-email">sabahussain81@gmail.com</a>
+          <a href={LINKEDIN_URL} target="_blank" rel="noreferrer" className="uline inline-block" data-testid="link-home-linkedin">LinkedIn ↗</a>
+        </div>
       </div>
     </div>
   );

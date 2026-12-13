@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Header, Page, useResume } from "@/components/site/shell";
-import { GITHUB_URL, RESUME_URL, SUBSTACK_URL } from "@/data/content";
+import { GITHUB_URL, LINKEDIN_URL, RESUME_URL, SUBSTACK_URL } from "@/data/content";
 
 function Row({ label, children }: { label: string; children: ReactNode }) {
   return (
@@ -70,6 +70,7 @@ export default function About() {
           </Row>
           <Row label="Links">
             <div className="flex flex-wrap gap-x-6 gap-y-2">
+              <a href={LINKEDIN_URL} target="_blank" rel="noreferrer" className="uline w-fit" data-testid="link-about-linkedin">LinkedIn</a>
               <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="uline w-fit" data-testid="link-about-github">GitHub</a>
               <a href={SUBSTACK_URL} target="_blank" rel="noreferrer" className="uline w-fit" data-testid="link-about-substack">Substack</a>
             </div>
