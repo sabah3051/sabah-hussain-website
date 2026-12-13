@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Sabah Hussain"
+description = "Personal website for Sabah Hussain inspired by paul.place, featuring About, Writings, Projects, and an attached downloadable/viewable resume."
+version = "1.0.0"
+id = "artifacts/sabah-hussain"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23162
+
+[services.development]
+run = "pnpm --filter @workspace/sabah-hussain run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/sabah-hussain", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/sabah-hussain/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23162"
+BASE_PATH = "/"
