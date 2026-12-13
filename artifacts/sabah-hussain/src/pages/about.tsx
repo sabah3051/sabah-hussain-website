@@ -18,11 +18,13 @@ export default function About() {
       <Header />
       <Page>
         <div className="max-w-[760px] mx-auto px-6 py-14 md:py-20">
-          <p className="serif text-[26px] md:text-[32px] leading-[1.3] mb-14" data-testid="text-bio">
-            Sabah Hussain is an economist and risk analyst. She has priced catastrophe exposure for global property accounts,
-            automated cloud compliance for a bank, re-engineered service operations as a consultant, and spent a summer
-            interviewing families in rural Pakistan about <em>who pays for clean water</em>. Her work keeps returning to one question:
-            how do numbers become decisions that people can trust?
+          <p className="serif text-[24px] md:text-[29px] leading-[1.36] mb-14" data-testid="text-bio">
+            Sabah Hussain is interested in problems relating primarily to economics, climate change, industrial policy and
+            how technology plays a role in developing industry and reshaping labor and societal configurations. She has
+            experience in technology consulting (implementation) and underwriting (real estate accounts through the lens of
+            climate risks) but considers herself to be a researcher. She is always looking for opportunities to serve so if
+            there is a way she can offer her services pro-bono, please drop her a note at{" "}
+            <a href="mailto:sabahussain81@gmail.com" className="uline cobalt">sabahussain81@gmail.com</a>.
           </p>
 
           <div className="flex flex-wrap items-center gap-x-8 gap-y-3 mb-14">
