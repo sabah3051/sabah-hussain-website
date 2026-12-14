@@ -240,17 +240,30 @@ function Detail({ p }: { p: (typeof PROJECTS)[number] }) {
           </span>
         ))}
       </div>
-      {p.url && (
-        <div className="mt-8 pt-5 border-t border-border">
-          <a
-            href={p.url}
-            target="_blank"
-            rel="noreferrer"
-            className="group inline-flex items-center gap-2 tracked uline cobalt"
-            data-testid={`link-project-live-${p.id}`}
-          >
-            {p.urlLabel ?? "Visit Project"} <span className="inline-block group-hover:translate-x-1 transition-transform">→</span>
-          </a>
+      {(p.url || p.repoUrl) && (
+        <div className="mt-8 pt-5 border-t border-border flex flex-wrap items-center gap-x-7 gap-y-2">
+          {p.url && (
+            <a
+              href={p.url}
+              target="_blank"
+              rel="noreferrer"
+              className="group inline-flex items-center gap-2 tracked uline cobalt"
+              data-testid={`link-project-live-${p.id}`}
+            >
+              {p.urlLabel ?? "Visit Project"} <span className="inline-block group-hover:translate-x-1 transition-transform">→</span>
+            </a>
+          )}
+          {p.repoUrl && (
+            <a
+              href={p.repoUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="tracked uline text-muted-foreground hover:text-foreground"
+              data-testid={`link-project-repo-${p.id}`}
+            >
+              GitHub ↗
+            </a>
+          )}
         </div>
       )}
     </div>

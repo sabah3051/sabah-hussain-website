@@ -33,6 +33,7 @@ export type Project = {
   tags: string[];
   url?: string;
   urlLabel?: string;
+  repoUrl?: string;
 };
 
 export const PROJECTS: Project[] = [
@@ -90,8 +91,9 @@ export const PROJECTS: Project[] = [
       "Open-source project available on GitHub.",
     ],
     tags: ["TypeScript", "Web App", "Habit Tracking"],
-    url: "https://github.com/sabah3051/dhikr-tracker",
-    urlLabel: "View on GitHub",
+    url: "https://dhikr-tracker.replit.app/",
+    urlLabel: "Open Dhikr Tracker",
+    repoUrl: "https://github.com/sabah3051/dhikr-tracker",
   },
 ];
 
