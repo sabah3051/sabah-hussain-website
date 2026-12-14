@@ -74,6 +74,25 @@ export const PROJECTS: Project[] = [
     url: "https://verses-quran.replit.app/page/126",
     urlLabel: "Open Verses",
   },
+  {
+    id: "dhikr-tracker",
+    n: "03",
+    title: "Dhikr Tracker",
+    org: "Personal Project",
+    place: "Web Application",
+    years: "2026",
+    role: "Creator & Builder",
+    summary:
+      "A devotional web application for tracking daily recitations of Salawat, Istighfar, and Tasbih Fatima toward a 100,000 goal for each.",
+    points: [
+      "Tracks daily recitations of Salawat, Istighfar, and Tasbih Fatima toward 100,000 each.",
+      "Built as a full-stack TypeScript web application with persistent progress tracking.",
+      "Open-source project available on GitHub.",
+    ],
+    tags: ["TypeScript", "Web App", "Habit Tracking"],
+    url: "https://github.com/sabah3051/dhikr-tracker",
+    urlLabel: "View on GitHub",
+  },
 ];
 
 export type Painting = {
