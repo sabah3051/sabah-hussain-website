@@ -95,6 +95,26 @@ export const PROJECTS: Project[] = [
     urlLabel: "Open Dhikr Tracker",
     repoUrl: "https://github.com/sabah3051/dhikr-tracker",
   },
+  {
+    id: "darzi",
+    n: "04",
+    title: "darzi — AI Textile Pairing Studio",
+    org: "Personal Project",
+    place: "Web Application",
+    years: "2026",
+    role: "Creator & Builder",
+    summary:
+      "An AI textile pairing studio for discovering complementary and contrasting fabric, color, and texture combinations.",
+    points: [
+      "Generates complementary, contrasting, or blended textile swatch pairings from any fabric, color, or texture prompt.",
+      "Includes Refine and Random swatch draws to broaden stylistic combinations across weaves and palettes.",
+      "Lets users pin favorite pairings and revisit previous studio draws.",
+    ],
+    tags: ["AI Studio", "Textiles", "TypeScript"],
+    url: "https://fabric-palette-finder.replit.app/",
+    urlLabel: "Open darzi",
+    repoUrl: "https://github.com/sabah3051/darzi",
+  },
 ];
 
 export type Painting = {
